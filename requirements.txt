@@ -1,0 +1,6 @@
+streamlit
+fitz
+numpy
+sentence-transformers
+scikit-learn
+openai
