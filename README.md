@@ -1,53 +1,65 @@
-📄 RAG PDF Q&A System
+# 📄 RAG PDF Q&A System
 
-A Retrieval-Augmented Generation (RAG) system built from scratch using Streamlit.
-Upload a PDF and interact with it by asking natural language questions. The system retrieves the most relevant document chunks using semantic search and generates contextual answers with OpenAI models.
+A **Retrieval-Augmented Generation (RAG)** system built **from scratch** using **Streamlit**.  
+Upload a PDF and interact with it by asking natural language questions. The system retrieves the most relevant document chunks using semantic search and generates contextual answers with OpenAI models.  
 
-🔗 Live Demo: Try it on Streamlit Cloud
+🔗 **Live Demo**: [Try it on Streamlit Cloud](https://8ae8rs9yhtn3ejxrvbylnr.streamlit.app/)
 
-🚀 Features
+---
 
-Built from scratch without pre-built RAG frameworks (no LangChain, no LlamaIndex)
+## 🚀 Features
+- Built **from scratch** without pre-built RAG frameworks (no LangChain, no LlamaIndex)  
+- PDF text extraction with **PyMuPDF (`fitz`)**  
+- Semantic chunking for large documents  
+- Embedding generation with **SentenceTransformers (`all-MiniLM-L6-v2`)**  
+- Semantic similarity search with **cosine similarity**  
+- Answer generation powered by **OpenAI GPT models**  
+- Clean and interactive **Streamlit UI**  
+- Deployed seamlessly on **Streamlit Cloud**  
 
-PDF text extraction with PyMuPDF (fitz)
+---
 
-Semantic chunking for large documents
+## 🛠️ Tech Stack
+- **Python**  
+- **Streamlit**  
+- **PyMuPDF (`fitz`)**  
+- **SentenceTransformers**  
+- **scikit-learn**  
+- **OpenAI API**  
 
-Embedding generation with SentenceTransformers (all-MiniLM-L6-v2)
+---
 
-Semantic similarity search with cosine similarity
+---
 
-Answer generation powered by OpenAI GPT models
+## 🔑 Configuration
 
-Clean and interactive Streamlit UI
+The app requires an **OpenAI API Key**:  
+- You’ll be prompted to enter it in the app when running locally or via the hosted version.  
+- You can get one from [OpenAI](https://platform.openai.com/).  
 
-Deployed seamlessly on Streamlit Cloud
+---
 
-🛠️ Tech Stack
+## 🌐 Deployment
 
-Python
+This project was **coded entirely from scratch** and deployed on **Streamlit Community Cloud**.  
 
-Streamlit
+👉 Live App: [https://8ae8rs9yhtn3ejxrvbylnr.streamlit.app/](https://8ae8rs9yhtn3ejxrvbylnr.streamlit.app/)
 
-PyMuPDF (fitz)
+---
 
-SentenceTransformers
+## 📌 Future Improvements
 
-scikit-learn
+- 📂 Support for multiple file uploads  
+- 🧩 Smarter chunking with overlap awareness  
+- 🔄 Option to use different embedding models  
+- 🗄️ Integration with vector databases (FAISS, Pinecone, Weaviate)  
 
-OpenAI API
+---
 
+## 🤝 Contributions
 
-🔑 Configuration
+Contributions, issues, and feature requests are welcome!  
+Feel free to **fork the repo** and open a **pull request (PR)**.  
 
-The app requires an OpenAI API Key:
+---
 
-You’ll be prompted to enter it in the app when running locally or via the hosted version.
-
-You can get one from OpenAI
-.
-
-🌐 Deployment
-
-This project was coded entirely from scratch and deployed on Streamlit Community Cloud.
-👉 https://8ae8rs9yhtn3ejxrvbylnr.streamlit.app/
